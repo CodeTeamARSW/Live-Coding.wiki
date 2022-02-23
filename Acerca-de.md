@@ -27,3 +27,5 @@ LiveCoding ofrece las siguientes funcionalidades:
 - **Salas de entorno educativo:** Para espacios educativos, LiveCoding permite la creación de salas de hasta 30 miembros en el cual se podrá crear un archivo de edición común.
 
 ## Historias de Usuario
+
+- https://trello.com/invite/b/MNHAgdYN/77c1d7d7dbcf71b32556b9372bc394b2/livecoding
