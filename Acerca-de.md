@@ -28,4 +28,4 @@ LiveCoding ofrece las siguientes funcionalidades:
 
 ## Historias de Usuario
 
-- https://trello.com/invite/b/MNHAgdYN/77c1d7d7dbcf71b32556b9372bc394b2/livecoding
+- https://tree.taiga.io/project/jose-gamboa-livecoding/backlog
