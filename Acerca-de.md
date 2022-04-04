@@ -28,4 +28,18 @@ LiveCoding ofrece las siguientes funcionalidades:
 
 ## Historias de Usuario
 
+Las historias de usuario se pueden visualizar ingresando en el siguiente link.
+
 - https://tree.taiga.io/project/jose-gamboa-livecoding/backlog
+
+## Diagramación
+
+### Edición de archivos concurrentes
+
++ **Diagrama de Actividades**
+
+![Diagrama de Actividades](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20actividades.png)
+
++ **Diagrama de Despliegue**
+
+![Diagrama de Despliegue](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20despliegue.png)
