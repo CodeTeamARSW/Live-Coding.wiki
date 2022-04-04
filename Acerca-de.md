@@ -36,10 +36,18 @@ Las historias de usuario se pueden visualizar ingresando en el siguiente link.
 
 ### Edición de archivos concurrentes
 
-+ **Diagrama de Actividades**
++ **Diagrama de Actividades Edición de Archivos**
 
-![Diagrama de Actividades](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20actividades.png)
+![Diagrama de Actividades Edición de Archivos](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20actividades%20File.png)
+
++ **Diagrama de Actividades Envío de mensajes del Chat**
+
+![Diagrama de Actividades Mensajes de Chat](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20actividades%20Chat.png)
 
 + **Diagrama de Despliegue**
 
 ![Diagrama de Despliegue](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20despliegue.png)
+
++ **Diagrama de componentes**
+
+![Diagrama de componentes]()
