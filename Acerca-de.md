@@ -50,4 +50,4 @@ Las historias de usuario se pueden visualizar ingresando en el siguiente link.
 
 + **Diagrama de componentes**
 
-![Diagrama de componentes]()
+![Diagrama de componentes](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20componentes.png)
