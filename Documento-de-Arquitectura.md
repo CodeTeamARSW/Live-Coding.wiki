@@ -52,6 +52,14 @@ Las historias de usuario se pueden visualizar ingresando en el siguiente link.
 
 ### Mantenibilidad
 
+Resultados de análisis de calidad de código con la herramienta SonarCloud:
+
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
+[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=bugs)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
+[![SonarCloud](https://sonarcloud.io/images/project_badges/sonarcloud-black.svg)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
 ### Seguridad
 
 ## 1.4 Descripción
@@ -90,7 +98,7 @@ A continuación, se presentan una serie de diagramas que permiten visualizar y c
 +   Presentación
 +   Persistencia
 
-**Capa de aplicación:** En la capa de aplicación se utilizarón las siguientes tecnologías:
+**Capa de aplicación:** En la capa de aplicación se utilizaron las siguientes tecnologías:
 
 +   Java : Java es una tecnología empleada para el desarrollo de aplicaciones que convierten a la Web en un elemento más interesante y útil. Empleamos este lenguaje de programación para el desarrollo de la aplicación de LiveCoding.
 
