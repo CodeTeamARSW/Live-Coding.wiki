@@ -58,6 +58,8 @@ Resultados de análisis de calidad de código con la herramienta SonarCloud:
 
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=bugs)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
 
+[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
 [![SonarCloud](https://sonarcloud.io/images/project_badges/sonarcloud-black.svg)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
 
 ### Seguridad
