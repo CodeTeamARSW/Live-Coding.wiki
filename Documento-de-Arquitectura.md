@@ -81,6 +81,11 @@ A continuación, se presentan una serie de diagramas que permiten visualizar y c
 
 ![Diagrama de Actividades Mensajes de Chat](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20actividades%20Chat.png)
 
++ **Diagrama de Actividades Envío de comentarios**
+
+![Diagrama de Actividades envío de comentarios](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20actividades%20Comentario.png)
+
+
 + **Diagrama de Despliegue**
 
 ![Diagrama de Despliegue](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20despliegue.png)
