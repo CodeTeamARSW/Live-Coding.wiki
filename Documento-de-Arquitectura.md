@@ -38,7 +38,7 @@ LiveCoding es una aplicación web que permite la codificación, depuración, cha
 - **Comentarios:** La aplicación cuenta con una sección para agregar comentarios 
 sobre cierta línea de código para poder agregar sugerencias, al agregar este, se resalta la línea de código y en la sección indicada se muestra a todos los demás usuarios el mensaje junto al nombre del autor del comentario.    
 
-- **Salas de equipo de trabajo:** Un usuario de LiveCoding puede crear una sala de desarrollo en donde se generara un código el cual podrá compartir con las personas que desee que editen su código.
+- **Salas de equipo de trabajo:** Un usuario de LiveCoding puede crear una sala de desarrollo en donde se generará un código el cual podrá compartir con las personas que desee que editen su código.
 
 ### Historias de Usuario
 
