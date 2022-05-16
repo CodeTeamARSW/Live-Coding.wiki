@@ -117,7 +117,7 @@ Las historias de usuario se pueden visualizar ingresando en el siguiente link.
 + Se hace uso del patrón MVN(Modelo-Vista-Controlador) mediante el framework de Spring para la construcción de la aplicación. 
 + Para garantizar el real-time de la aplicación en la edición de archivos, mensajes del chat y comentarios se hace uso del módulo de STOMP para el aprovechamiento y configuración de los tópicos. 
 + Se implementa una base de datos relacional para garantizar la persistencia y almacenar los datos de usuarios, salas, mensajes y logs de eventos. Los comentarios no se hacen persistentes.    
-+ La descripción del stack de tecnologías usado en cada capa puede verse en el númeral ***1.5 Descripción de la arquitectura y del Stack de tecnologías utilizado.***
++ La descripción del stack de tecnologías usado en cada capa puede verse en el númeral ***1.8 Descripción de la arquitectura y del Stack de tecnologías utilizado.***
 
 ## 1.7 Descripción de los diagramas
 
