@@ -149,19 +149,17 @@ Los colores especifican los CRUDs implementados para la construcción.
 
 ![Diagrama de Actividades envío de comentarios](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20actividades%20Comentario.png)
 
-
-+ **Diagrama de Despliegue**
-
-![Diagrama de Despliegue](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20despliegue.png)
-
 + **Diagrama de componentes**
 
 ![Diagrama de componentes](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20componentes.png)
 
 
++ **Diagrama de Despliegue**
+
+![Diagrama de Despliegue](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20de%20despliegue.png)
 
 
-## 1.5 Descripción de la arquitectura y del Stack de tecnologías utilizado
+## 1.8 Descripción de la arquitectura y del Stack de tecnologías utilizado
 
 ## Capas
 
@@ -191,4 +189,13 @@ Los colores especifican los CRUDs implementados para la construcción.
 **Capa de persistencia:** 
 
 +   PostgreSQL: Postgrest es un sistema gestor de bases de datos relacionales. Fue usado para la persistencia de la información correspondiente al proyecto.
+
+## 1.9 Conclusiones
+
+En el presente documento se presentó la arquitectura para la aplicación web LiveCoding. Esta aplicación responde a la necesidad de la codificación en tiempo real para equipos u estudiantes de desarrollo. Considerando el requerimiento de un servicio on-line, se propone un sistema basado en una aplicación web.
+
+Para esto la arquitectura de software que se presenta esta basada en el patrón de diseño Model-View-Controler (MVC) apoyado por servicios cloud suministrados por Microsoft Azure. La decisión de desplegar el aplicativo en la nube surge a partir de la necesidad de tener una alta disponibilidad debido a la finalidad de la aplicación, aunque por restricciones de tiempo los requisitos de implementación no fueron satisfechos, por ende la culminación de este requisito será cubierto en futuras actualizaciones.
+
+En cuanto al aspecto de seguridad se cumple con los requerimientos de no repudio y/o trazabilidad especificados. Esto se logra a través del sistema de Logs personalizados e implementados por el equipo de desarrollo. De igual manera la inspección de código estático como requisito para el atributo de Mantenibilidad evidencia las prácticas de seguridad implementadas en el desarrollo de la aplicación teniendo como resultado un código libre de vulnerabilidades o bugs que puedan llegar a afectar la disponibilidad, integridad o la confidencialidad de la aplicación en general.
+
 
