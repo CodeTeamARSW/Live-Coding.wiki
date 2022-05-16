@@ -129,10 +129,11 @@ A continuación, se presentan una serie de diagramas que permiten visualizar y c
 
 ![Diagrama E-R](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/DiagramaDeConceptos.png)
 
-Los colores 
+Los colores especifican los CRUDs implementados para la construcción. 
+
 ### Diagrama E-R
 
-![Diagrama E-R](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20E%R.png)
+![Diagrama E-R](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20E-R.png)
 
 ### Edición de archivos concurrentes
 
