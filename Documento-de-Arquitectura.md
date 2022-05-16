@@ -18,12 +18,7 @@ En sus inicios la programación se realizó de manera individual ya que los proy
 
 LiveCoding es una aplicación web que permite la codificación, depuración, chat y comentarios de manera instantánea para equipos de trabajo con el fin de hacer más fluida la interacción y comunicación entre los diferentes miembros de un mismo proyecto.
 
-## 1.2 Alcance
-
- Con LiveCoding se busca brindar una poderosa herramienta de conexión y comunicación en la que los usuarios puedan realizar y visualizar sus aportes y los de sus compañeros en tiempo real permitiendo la creación de equipos de trabajo de hasta 10 usuarios.
-
-
-## 1.3 Funcionalidades
+## 1.2 Funcionalidades
 
 ### LiveCoding ofrece las siguientes funcionalidades:
 
@@ -46,34 +41,98 @@ Las historias de usuario se pueden visualizar ingresando en el siguiente link.
 
 - https://tree.taiga.io/project/jose-gamboa-livecoding/backlog
 
-## 1.4 Atributos de calidad
 
-### Disponibilidad
+## 1.3 Alcance
 
-### Mantenibilidad
+ Con LiveCoding se busca brindar una poderosa herramienta de conexión y comunicación en la que los usuarios puedan realizar y visualizar sus aportes y los de sus compañeros en tiempo real permitiendo la creación de equipos de trabajo de hasta 10 usuarios.
 
-Resultados de análisis de calidad de código con la herramienta SonarCloud:
+## 1.4 Supuestos  
 
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
++ Los usuarios de LiveCoding compilan y ejecutan los proyectos realizados en ambientes externos.
 
-[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=bugs)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
++ Los usuarios de LiveCoding poseen una conexión estable y veloz, de esta forma no se presentarán inconsistencias debido a la latencia. 
 
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
++ Se asume que en los términos y condiciones de la aplicación el usuario autoriza el acceso a sus datos de conexión. 
 
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+## 1.5 Restricciones 
 
-[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
++ Los productos usados para el funcionamiento de la aplicación deben ser Microsoft Azure. 
 
-[![SonarCloud](https://sonarcloud.io/images/project_badges/sonarcloud-black.svg)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
++ La arquitectura planteada debe permitir escalar horizontalmente la aplicación. 
 
-### Seguridad
++ Se deben garantizar los atributos de calidad de Disponibilidad, Mantenibilidad y Seguridad.
 
-## 1.4 Descripción
+    ## 1.5.1 Atributos de calidad
 
-A continuación, se presentan una serie de diagramas que permiten visualizar y comprender la arquitectura de la aplicación LiveCoding. 
+    ### **Disponibilidad**
+    Se debe garantizar una alta disponibilidad de la aplicación, para esto se emplea un LoadBalancer de Azure junto a dos máquinas vistuales que ejecutan la aplicación. (Ver diagrama de despliegue)
+
+    | Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta |
+    | -- | -- | -- | -- | -- | -- |
+    | VM donde se encuentra el servicio  | Caída del servicio  | Proceso de la aplicación | De ejecución |Migración del servicio a otra de las VM disponibles | Tiempo de recuperación del servicio |
+
+
+    ### **Mantenibilidad**
+
+    Se debe garantizar la mantenibilidad de la aplicación, para esto se implementa una inspección continúa del código estático de la aplicación mediante la herramienta de SonarCloud en donde se válida que no se presenten bugs, vulnerabilidades entre otros. Esta herramienta se integra al ciclo de integración continúa que se realiza mediante CircleCI.
+
+    | Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta |
+    | -- | -- | -- | -- | -- | -- |
+    | Código fuente de la aplicación | Despliegue de la aplicación | Proceso de análisis del código fuente | De **despliegue** | Inspección del código fuente en la integración continua | Métricas de calidad para cada uno de los aspectos |
+
+    **CircleCI:**
+
+    [![CircleCI](https://circleci.com/gh/CodeTeamARSW/Live-Coding/tree/master.svg?style=svg)](https://app.circleci.com/pipelines/github/CodeTeamARSW/Live-Coding?filter=all)
+
+   
+    Resultados de análisis de calidad de código con la herramienta **SonarCloud**:
+
+    [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
+    [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=bugs)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
+    [![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
+    [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
+    [![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
+    [![SonarCloud](https://sonarcloud.io/images/project_badges/sonarcloud-black.svg)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
+
+    ### **Seguridad**
+
+    Se debe garantizar la trazabilidad y no repudio de las actividades realizadas por los usuarios en la aplicación. Para esto se tiene un sistema de Logs el cual por cada evento que se presenta en la aplicación es guardado en la base de datos mediante la ejecución de un hilo para evitar afectar el rendimiento de la aplicación. 
+
+    | Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta |
+    | -- | -- | -- | -- | -- | -- |
+    | Usuario de la aplicación con intenciones maliciosas  |Intento de alterar o modificar proyectos ingresandoa la sala sin autenticarse en la aplicación.  | Proyectos almacenados en la base de dato | De ejecución |Migración del servicio a otra de las VM disponibles | Identificación de los atributos de la red desde donde se esta intentando realizar la conexión de manera inmediata.
+
+## 1.6 Decisiones arquitectónicas
+
++ Los productos de Microsoft Azure usados son:
+    - Azure Load Balancer: Distribuye el tráfico de las peticiones de ejecucción de la aplicación.
+    - Azure Virtual Machine: Se hace uso de dos máquinas virtuales para ejecutar la aplicación y garantizar la prestabilidad del servicio.
+    - Azure DataBase for PostgreSQL: Base de datos relacional donde se almacenan los datos de la aplicación. 
++ Se implementa un estilo arquitectónico de API-REST con un nivel de madurez 3.   
++ Se hace uso del patrón MVN(Modelo-Vista-Controlador) mediante el framework de Spring para la construcción de la aplicación. 
++ Para garantizar el real-time de la aplicación en la edición de archivos, mensajes del chat y comentarios se hace uso del módulo de STOMP para el aprovechamiento y configuración de los tópicos. 
++ Se implementa una base de datos relacional para garantizar la persistencia y almacenar los datos de usuarios, salas, mensajes y logs de eventos. Los comentarios no se hacen persistentes.    
++ La descripción del stack de tecnologías usado en cada capa puede verse en el númeral ***1.5 Descripción de la arquitectura y del Stack de tecnologías utilizado.***
+
+## 1.7 Descripción de los diagramas
+
+    A continuación, se presentan una serie de diagramas que permiten visualizar y comprender la arquitectura de la aplicación LiveCoding.
 
 ## Diagramación
 
+### Diagrama de conceptos
+
+![Diagrama E-R](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/DiagramaDeConceptos.png)
+
+Los colores 
+### Diagrama E-R
+
+![Diagrama E-R](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/Diagrama%20E%R.png)
 
 ### Edición de archivos concurrentes
 
@@ -127,8 +186,8 @@ A continuación, se presentan una serie de diagramas que permiten visualizar y c
 
 + JavaScript:  JavaScript es el lenguaje de programación encargado de dotar de mayor interactividad y dinamismo a las páginas web. Este fue usado para las interacciones del usuario y para la conexión con el servidor de la capa de aplicación.
 
++ 
+
 **Capa de persistencia:** 
 
 +   PostgreSQL: Postgrest es un sistema gestor de bases de datos relacionales. Fue usado para la persistencia de la información correspondiente al proyecto.
-
-+ Azure Cosmos DB: Azure Cosmos DB es un servicio de base de datos NoSQL totalmente gestionado para el desarrollo de aplicaciones modernas. Esta es implementada para el almacenamiento de Logs del sistema.
