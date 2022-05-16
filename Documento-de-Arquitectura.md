@@ -95,8 +95,6 @@ Las historias de usuario se pueden visualizar ingresando en el siguiente link.
 
     [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
 
-    [![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=CodeTeamARSW_Live-Coding&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
-
     [![SonarCloud](https://sonarcloud.io/images/project_badges/sonarcloud-black.svg)](https://sonarcloud.io/summary/new_code?id=CodeTeamARSW_Live-Coding)
 
     ### **Seguridad**
@@ -105,7 +103,7 @@ Las historias de usuario se pueden visualizar ingresando en el siguiente link.
 
     | Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta |
     | -- | -- | -- | -- | -- | -- |
-    | Usuario de la aplicación con intenciones maliciosas  |Intento de alterar o modificar proyectos ingresandoa la sala sin autenticarse en la aplicación.  | Proyectos almacenados en la base de dato | De ejecución |Migración del servicio a otra de las VM disponibles | Identificación de los atributos de la red desde donde se esta intentando realizar la conexión de manera inmediata.
+    | Usuario de la aplicación con intenciones maliciosas  |Intento de alterar o modificar proyectos ingresando a la sala sin autenticarse en la aplicación.  | Proyectos almacenados en la base de dato | De ejecución |Migración del servicio a otra de las VM disponibles | Identificación de los atributos de la red desde donde se esta intentando realizar la conexión de manera inmediata.
 
 ## 1.6 Decisiones arquitectónicas
 
