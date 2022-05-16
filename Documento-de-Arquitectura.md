@@ -185,8 +185,7 @@ Los colores
 +   CSS: CSS es un lenguaje que permite dar estilo a los archivos html. CSS fue empleado para dar estilo y posicionar visualmente las diferentes interfaces. 
 
 + JavaScript:  JavaScript es el lenguaje de programación encargado de dotar de mayor interactividad y dinamismo a las páginas web. Este fue usado para las interacciones del usuario y para la conexión con el servidor de la capa de aplicación.
-
-+ 
+ 
 
 **Capa de persistencia:** 
 
