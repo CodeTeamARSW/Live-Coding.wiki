@@ -121,7 +121,7 @@ Las historias de usuario se pueden visualizar ingresando en el siguiente link.
 
 ## 1.7 Descripción de los diagramas
 
-    A continuación, se presentan una serie de diagramas que permiten visualizar y comprender la arquitectura de la aplicación LiveCoding.
+A continuación, se presentan una serie de diagramas que permiten visualizar y comprender la arquitectura de la aplicación LiveCoding.
 
 ## Diagramación
 
@@ -191,3 +191,4 @@ Los colores
 **Capa de persistencia:** 
 
 +   PostgreSQL: Postgrest es un sistema gestor de bases de datos relacionales. Fue usado para la persistencia de la información correspondiente al proyecto.
+
