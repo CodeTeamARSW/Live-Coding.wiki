@@ -123,6 +123,10 @@ A continuación, se presentan una serie de diagramas que permiten visualizar y c
 
 ## Diagramación
 
+### Diagrama de contexto
+
+![Diagrama contexto](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/DiagramaContexto.jpg)
+
 ### Diagrama de conceptos
 
 ![Diagrama E-R](https://github.com/CodeTeamARSW/Live-Coding/blob/master/img/DiagramaDeConceptos.png)
