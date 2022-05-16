@@ -12,7 +12,7 @@
 
 # 1. Introducción 
 
-En sus inicios la programación se realizó de manera individual ya que los proyectos eran llevados por una sola persona, posteriormente se fue escalando al punto de tener equipos de trabajo desarrollando un mismo proyecto mediante el uso de nuevas herramientas como los repositorios en los que cada persona trabaja localmente para después actualizar el código alojado en el repositorio. Con LiveCoding hacer de esto una experiencia mejorada.
+En sus inicios la programación se realizó de manera individual ya que los proyectos eran llevados por una sola persona, posteriormente se fue escalando al punto de tener equipos de trabajo desarrollando un mismo proyecto mediante el uso de nuevas herramientas como los repositorios en los que cada persona trabaja localmente para después actualizar el código alojado en el repositorio. Con LiveCoding buscamos hacer de esto una experiencia mejorada.
 
 ## 1.1 Próposito 
 
